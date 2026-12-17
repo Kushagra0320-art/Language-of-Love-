@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Language of Love</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans&family=Noto+Sans+Devanagari&family=Noto+Sans+Bengali&family=Noto+Sans+Tamil&family=Noto+Sans+Telugu&family=Noto+Sans+Kannada&family=Noto+Sans+Malayalam&family=Noto+Sans+Gujarati&family=Noto+Sans+Arabic&family=Noto+Sans+Hebrew&family=Noto+Sans+Thai&family=Noto+Sans+SC&family=Noto+Sans+JP&family=Noto+Sans+KR&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--pink:#ff5fc8}
+html,body{margin:0;height:100%;background:#000;color:#f6c6ea;font-family:"Noto Sans",system-ui,sans-serif;overflow:hidden}
+canvas{display:block;touch-action:none}
+#hud{position:fixed;left:16px;top:14px;font-size:12px;opacity:.7}
+#hud b{display:block;font-size:30px;color:#fff}
+#bar{position:fixed;left:12px;right:12px;bottom:14px;display:flex;gap:8px}
+#bar input{flex:1;min-width:0;background:#150d14;border:1px solid #3a2436;color:inherit;padding:11px 12px;border-radius:10px;font:inherit}
+#bar button{background:var(--pink);color:#1a0214;border:0;border-radius:10px;padding:0 14px;font:inherit;font-weight:700}
+#msg{position:fixed;inset:0;display:grid;place-items:end center;text-align:center;pointer-events:none;opacity:0;transition:opacity 1s;padding:24px 24px 40px}
+#msg.on{opacity:1}
+#msg div{font-size:clamp(22px,5vw,44px);text-shadow:0 0 24px #ff5fc8}
+#msg small{display:block;font-size:14px;opacity:.7;margin-top:8px}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head><body>
+<script>
+addEventListener('error',e=>{document.body.insertAdjacentHTML('beforeend','<pre style="position:fixed;left:8px;right:8px;top:8px;color:#ff9;background:#300;padding:8px;font:12px monospace;white-space:pre-wrap;z-index:9">Error: '+e.message+'</pre>')});
+addEventListener('unhandledrejection',e=>{document.body.insertAdjacentHTML('beforeend','<pre style="position:fixed;left:8px;right:8px;top:8px;color:#ff9;background:#300;padding:8px;font:12px monospace;white-space:pre-wrap;z-index:9">Error: '+(e.reason&&e.reason.message||e.reason)+'</pre>')});
+</script>
+<div id="msg"><div id="mt"></div></div>
+<script type="module" src="main.js?v=4"></script>
+</body></html>
